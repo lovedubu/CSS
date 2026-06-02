@@ -1,0 +1,27 @@
+h1 {
+    color: #9b59b6
+}
+
+p {
+    font-size: 16px;
+    font-family: Verdana;
+    font-style: italic;
+}
+
+.sub-header {
+    color: #2980b9
+}
+
+p::first-letter {
+    font-size: 200%;
+    color: #2980b9;
+}
+
+h1::before {
+    content: "Topic: ";
+}
+
+body {
+    margin-left:10%;
+    margin-right:10%;
+}
