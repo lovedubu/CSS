@@ -1,0 +1,15 @@
+.box{
+    border: 50px solid red;
+    width: 200px;
+    padding: 50px;
+}
+
+.green{
+    border-color: green;
+    margin-top: 20px;
+}
+
+.blue{
+    border-color: blue;
+    margin-top:20px
+}
